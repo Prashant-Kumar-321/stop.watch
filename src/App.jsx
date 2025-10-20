@@ -7,12 +7,15 @@ const App = () => {
 			>
 			<StopWatch />
 			
-			{/* /stop.watch/ is github repository name: for production  */}
-			{/* resource url pattern: ./stop.watch/<resour-path>.ext  */}
-
-			<video src="/stop.watch/diwali-cracker-background.mp4" autoPlay muted playsInline loop
+			<video 
+				src="/stop.watch/diwali-cracker-background.mp4"
+				autoPlay
+				muted
+				playsInline
+				loop
 				className='h-full w-full object-cover'
-			></video>
+			>
+			</video>
 
 		</div>
 	)
